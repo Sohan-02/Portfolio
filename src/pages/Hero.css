@@ -1,0 +1,10 @@
+.hero{
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 48px;
+    align-items: center;
+    padding: 8vh 5vw;
+     max-width: 1200px;
+     margin: auto;
+
+}
