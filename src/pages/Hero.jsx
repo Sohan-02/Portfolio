@@ -6,8 +6,16 @@ export default function Hero() {
     <>
     <section className="hero">
         <div className="hero-text">
-            <p className="hello">Hello ,I'm</p>
+            <p className="hello">Hello , I'm</p>
             <h2 className="my-name">Sohan Sanagale</h2>
+            <br />
+            <p className='intro-para'>BSc IT graduate passionate about web development and creating modern, user-friendly digital experiences.</p>
+        
+<div className="hero-buttons">
+    <button className="btn-primary">View Projects</button>
+    {/* <button className="btn-outline">Download Resume</button> */}
+</div>
+
         </div>
     </section>
     </>
