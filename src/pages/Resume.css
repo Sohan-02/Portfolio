@@ -1,0 +1,94 @@
+
+.resume {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 8vh 10vw;
+    max-width: 1200px;
+    margin: auto;
+
+    min-height: 80vh;
+    scroll-margin-top: 100px;
+}
+
+.resume-content {
+    width: 100%;
+    max-width: 850px;
+}
+
+.resume-content h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.resume-content p {
+    max-width: 750px;
+    font-size: 16px;
+    line-height: 1.7;
+    word-spacing: 2px;
+    letter-spacing: 0.2px;
+    margin: 0 0 12px;
+}
+
+/* Education and Career */
+
+.resume-item{
+    margin-top: 35px;
+}
+
+.resume-details {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.resume-item h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.resume-item p {
+    margin: 0;
+}
+
+/* Download Button */
+
+.resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 25px;
+    padding: 11px 18px;
+
+    color: white;
+    background: #191919;
+
+    border: 1px solid #555;
+    border-radius: 7px;
+
+    font-size: 14px;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.resume-btn:hover {
+    background: #292929;
+    border-color: #999;
+    transform: translateY(-3px);
+}
+
+.resume-btn span {
+    font-size: 17px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .resume {
+        padding: 70px 5%;
+    }
+}

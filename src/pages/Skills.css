@@ -1,0 +1,140 @@
+
+/* Skills Section */
+
+.skills {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 8vh 10vw;
+    max-width: 1200px;
+    margin: auto;
+
+    min-height: 80vh;
+    scroll-margin-top: 100px;
+}
+
+.skills-content {
+    width: 100%;
+    max-width: 850px;
+}
+
+/* Introduction */
+
+.skills-intro h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.skills-intro p {
+    max-width: 750px;
+    font-size: 16px;
+    line-height: 1.7;
+    word-spacing: 2px;
+    letter-spacing: 0.2px;
+    color: #ccc;
+    margin-top: 0;
+}
+
+/* Technology Stack */
+
+.skills-stack {
+    margin-top: 35px;
+}
+
+.skills-stack h3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #aaa;
+    margin-bottom: 18px;
+}
+
+/* Technology Pills */
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-list span {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 9px 16px;
+
+    border: 1px solid #444;
+    border-radius: 20px;
+
+    font-size: 14px;
+    color: #ddd;
+
+    background: #191919;
+
+    transition: 0.3s ease;
+}
+
+.skills-list span:hover {
+    border-color: #888;
+    background: #252525;
+    transform: translateY(-3px);
+}
+
+/* Currently Improving */
+
+.improving-section {
+    margin-top: 40px;
+    padding: 22px 24px;
+
+    background: #191919;
+    border: 1px solid #303030;
+    border-radius: 12px;
+
+    max-width: 750px;
+}
+
+.improving-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 10px;
+}
+
+.improving-heading h3 {
+    font-size: 17px;
+    margin: 0;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+
+    background: #aaa;
+    border-radius: 50%;
+}
+
+.improving-section p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .skills {
+        padding: 70px 5%;
+    }
+
+    .skills-list {
+        gap: 10px;
+    }
+
+    .improving-section {
+        padding: 18px;
+    }
+
+}

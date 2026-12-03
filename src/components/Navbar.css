@@ -45,6 +45,9 @@ backdrop-filter: blur(15px);
         inset 0 1px rgba(255, 255, 255, 0.08);
 }
 
+
+
+
 //nav-links-liquis glass
 
 
@@ -59,11 +62,20 @@ backdrop-filter: blur(15px);
 }
 
 /* liquid glass nav ends */
+
 .brand {
+
     text-decoration: none;
     color: white;
-    font-size: 26px;
-    font-weight: 700;
+
+    font-family: 'Draco', sans-serif;
+    font-size: 20px;
+    font-weight: 100;
+    
+    letter-spacing: 4px;
+
+    display: inline-block;
+    line-height: 1;
 }
 
 .navbar {

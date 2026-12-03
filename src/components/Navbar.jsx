@@ -6,7 +6,7 @@ export default function Navbar() {
   return (
     <>
     <header className="nav">
-    <a href="#top" className='brand'>SS</a>
+    <a href="#top" className='brand'>SOHAN</a>
 
     <nav className="navbar">
   <a href="#about">About</a>

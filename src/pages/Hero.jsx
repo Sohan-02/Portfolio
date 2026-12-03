@@ -12,7 +12,9 @@ export default function Hero() {
             <p className='intro-para'>BSc IT graduate passionate about web development and creating modern, user-friendly digital experiences.</p>
         
 <div className="hero-buttons">
-    <button className="btn-primary">View Projects</button>
+    <a href="#projects" className="btn-primary">
+  View Projects
+</a>
     {/* <button className="btn-outline">Download Resume</button> */}
 </div>
 
