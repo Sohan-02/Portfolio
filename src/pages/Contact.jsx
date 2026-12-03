@@ -25,7 +25,7 @@ export default function Contact() {
             <div>
               <span>Email</span>
               <a href="mailto:sohansangale087@gmail.com">
-                sohansangale087@gmail.com  |  +917977430072
+                sohansangale087@gmail.com  |  +91 7977430072
               </a>
             </div>
 
